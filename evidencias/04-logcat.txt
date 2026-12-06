@@ -1,0 +1,27 @@
+--------- beginning of main
+--------- beginning of system
+D/RegistroContactos( 2630): MainActivity.onCreate
+D/RegistroContactos( 2630): MainActivity.onStart
+D/RegistroContactos( 2630): MainActivity.onResume
+D/RegistroContactos( 2630): MainActivity.onPause
+D/RegistroContactos( 2630): ConfirmacionActivity.onCreate
+D/RegistroContactos( 2630): ConfirmacionActivity.onStart
+D/RegistroContactos( 2630): ConfirmacionActivity.onResume
+D/RegistroContactos( 2630): MainActivity.onStop
+D/RegistroContactos( 2630): ConfirmacionActivity.onPause
+D/RegistroContactos( 2630): MainActivity.onRestart
+D/RegistroContactos( 2630): MainActivity.onStart
+D/RegistroContactos( 2630): MainActivity.onResume
+D/RegistroContactos( 2630): ConfirmacionActivity.onStop
+D/RegistroContactos( 2630): ConfirmacionActivity.onDestroy
+D/RegistroContactos( 2630): MainActivity.onPause
+D/RegistroContactos( 2630): ConfirmacionActivity.onCreate
+D/RegistroContactos( 2630): ConfirmacionActivity.onStart
+D/RegistroContactos( 2630): ConfirmacionActivity.onResume
+D/RegistroContactos( 2630): MainActivity.onStop
+D/RegistroContactos( 2630): ConfirmacionActivity.onPause
+D/RegistroContactos( 2630): MainActivity.onRestart
+D/RegistroContactos( 2630): MainActivity.onStart
+D/RegistroContactos( 2630): MainActivity.onResume
+D/RegistroContactos( 2630): ConfirmacionActivity.onStop
+D/RegistroContactos( 2630): ConfirmacionActivity.onDestroy

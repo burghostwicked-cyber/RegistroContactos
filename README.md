@@ -11,8 +11,13 @@ Aplicación Android de dos pantallas hecha con Java y layouts XML.
 
 La lista vive en un ViewModel, por lo que se conserva al girar la pantalla y se pierde si Android finaliza el proceso.
 
-## Evidencias para la entrega
+## Evidencias de ejecución
 
-En el emulador, usa **Take Screenshot** para capturar el formulario con un error visible, la pantalla de confirmación y el contacto en la lista. Captura también Logcat con el filtro activo. Guarda las imágenes en una carpeta `evidencias` y adjúntalas junto al enlace del repositorio.
+La APK se compiló con Gradle y se probó en un emulador de Android 6.0 (API 23).
 
-Para publicar desde Android Studio, usa **Git > GitHub > Share Project on GitHub**. Elige **RegistroContactos** como nombre del repositorio y agrega las capturas con un commit y un push. Comparte la URL del repositorio con el docente y verifica que pueda abrirla.
+- [Validación de campos vacíos](evidencias/01-validacion.png)
+- [Pantalla de confirmación](evidencias/02-confirmacion.png)
+- [Contacto agregado al RecyclerView](evidencias/03-lista.png)
+- [Registro del ciclo de vida en Logcat](evidencias/04-logcat.txt)
+
+Se comprobó que **Volver** conserva los datos sin agregar el contacto y que **Confirmar** agrega el registro a la lista.
