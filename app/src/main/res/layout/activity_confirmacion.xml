@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/fondo">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView style="@style/Titulo" android:text="@string/confirmacion" />
+        <TextView style="@style/Subtitulo" android:text="@string/revisa_datos" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/datos" android:layout_marginTop="18dp"
+            android:background="@drawable/tarjeta" android:padding="18dp"
+            android:textSize="17sp" android:textColor="@color/texto" />
+        <Button style="@style/Boton" android:id="@+id/confirmar" android:text="@string/confirmar" />
+        <Button style="@style/Boton" android:id="@+id/volver" android:text="@string/volver" android:backgroundTint="@color/secundario" android:textColor="@color/texto"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RegistroContactos</string>
+    <string name="instruccion">Completa los datos del contacto.</string>
+    <string name="nombre">Nombre completo</string>
+    <string name="correo">Correo electrónico</string>
+    <string name="telefono">Teléfono de 8 dígitos</string>
+    <string name="categoria">Categoría</string>
+    <string name="revisar">Revisar datos</string>
+    <string name="registros">Contactos registrados</string>
+    <string name="vacio">Todavía no hay contactos.</string>
+    <string name="confirmacion">Confirmar contacto</string>
+    <string name="revisa_datos">Revisa los datos antes de agregar el contacto.</string>
+    <string name="confirmar">Confirmar</string>
+    <string name="volver">Volver</string>
+    <string name="detalles">Nombre: %1$s\n\nCorreo: %2$s\n\nTeléfono: %3$s\n\nCategoría: %4$s</string>
+    <string name="detalle_fila">%1$s\n%2$s · %3$s</string>
+    <string-array name="categorias">
+        <item>Selecciona una categoría</item>
+        <item>Personal</item>
+        <item>Estudio</item>
+        <item>Trabajo</item>
+    </string-array>
+</resources>
